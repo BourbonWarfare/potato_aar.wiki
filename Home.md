@@ -4,4 +4,4 @@ potato_aar is an ARMA addon that allows the recording of multiplayer ARMA sessio
 
 ### [C++ Extension Development](https://github.com/BourbonWarfare/potato_aar/wiki/CPP-Extension-Development)
 
-### [Running in ARMA](Running extension in ARMA)
+### [Running in ARMA](https://github.com/BourbonWarfare/potato_aar/wiki/Running-extension-in-ARMA)
