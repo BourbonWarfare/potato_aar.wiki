@@ -1,4 +1,4 @@
-The ARMA extension has little features. It should just take data provided and send it across the network for the external program to manage.
+The ARMA extension has little features. It should just take data provided and send it across the network for the external program to manage. In MSVC you must build in `release` in order for ARMA not to crash when calling the extension
 
 # File Structure
 There are 3 main files (and their associated cpp files) that control everything.
