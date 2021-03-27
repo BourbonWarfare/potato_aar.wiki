@@ -1,7 +1,7 @@
-## About
+### About
 * [Home](https://github.com/BourbonWarfare/potato_aar/wiki)
 
-## Development
+### Development
 
 * Extending SQF
 * [Extending C++ Extension](https://github.com/BourbonWarfare/potato_aar/wiki/CPP-Extension-Development)
