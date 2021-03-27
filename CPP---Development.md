@@ -2,8 +2,8 @@
 The files within the external program are setup such that any headers are placed in `include` and any source files are placed in `source`.
 
 # Implemented Files
-* [dataServer.hpp](na)
-* [eventSubscriber.hpp](na)
+* [dataServer.hpp](https://github.com/BourbonWarfare/potato_aar/wiki/dataServer.hpp)
+* [eventSubscriber.hpp](https://github.com/BourbonWarfare/potato_aar/wiki/eventSubscriber.hpp)
 
 # Implementing new functionality
 In `main.cpp` you can see an example of how to subscribe to packets. For any function that is subscribed, it will be called in an external thread when signalled and will block the server until it returns.
