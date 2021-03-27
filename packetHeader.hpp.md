@@ -1,4 +1,4 @@
-## `struct packetHeader`
+## `struct potato::packetHeader`
 
 #### `const uint16_t c_version`
 The current version of the header. Can be used to allow for backwards compatible header types
