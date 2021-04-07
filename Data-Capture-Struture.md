@@ -7,7 +7,7 @@ This is from the perspective of the data being collected from the game engine.
 # Summary 
 The data captured will be on two different levels. Over all events and specific unit/object data. 
 
-## General Events
+## General Unit/Object Events
 * 1 - Unit Created
 * 2 - Unit Killed
 * 3 - Unit enters vehicle
