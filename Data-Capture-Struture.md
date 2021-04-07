@@ -24,4 +24,5 @@ When sent to the program there would need to be a identifier connected with the 
 * 2 - 
 
 ## Packet IDs
-* 1 - NA
+* 1 - Debug Message
+* 2 - Game Event
