@@ -7,6 +7,15 @@ This is from the perspective of the data being collected from the game engine.
 # Summary 
 The data captured will be on two different levels. Over all events and specific unit/object data. 
 
-## ARMA Events
+## General Events
 * 1 - Unit Created
 * 2 - Unit Killed
+* 3 - Unit enters vehicle
+* 4 - Unit exits vehicle
+* 5 - Projectile fired -  definition of projectile needs to be narrowed down
+* 6 - Projectile Destoryed
+
+## Unit Data and Events
+* 1 - Position
+* 2 - 
+
