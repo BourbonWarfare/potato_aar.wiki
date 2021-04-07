@@ -9,6 +9,7 @@ The data captured will be on two different levels. Over all events and specific 
 
 ## General Unit/Object Events
 When sent to the program there would need to be a identifier connected with the given object.
+* 0 - CBA_MissionTime
 * 1 - Object Created
 * 2 - Object Killed
 * 3 - Object enters vehicle
@@ -20,11 +21,13 @@ When sent to the program there would need to be a identifier connected with the 
 * 9 - Marker updated
 
 ## Unit/Object Update Data
+* 0 - CBA_MissionTime
 * 1 - Identifier
 * 2 - Position
 * 3 - Object Azimuth and Elevation - https://cbateam.github.io/CBA_A3/docs/files/common/fnc_viewDir-sqf.html#CBA_fnc_viewDir
 
 ## Projectile Update Data
+* 0 - CBA_MissionTime
 * 1 - Identifier
 * 2 - Position
 * 3 - VectorUp and VectorDir Array
