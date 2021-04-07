@@ -8,14 +8,16 @@ This is from the perspective of the data being collected from the game engine.
 The data captured will be on two different levels. Over all events and specific unit/object data. 
 
 ## General Unit/Object Events
-* 1 - Unit Created
-* 2 - Unit Killed
-* 3 - Unit enters vehicle
-* 4 - Unit exits vehicle
+When sent to the program there would need to be a identifier connected with the given object.
+* 1 - Object Created
+* 2 - Object Killed
+* 3 - Object enters vehicle
+* 4 - Object exits vehicle
 * 5 - Projectile fired -  definition of projectile needs to be narrowed down
-* 6 - Projectile Destoryed
-* 7 - Marker Created
-* 8 - Marker Destroyed
+* 6 - Projectile destroyed
+* 7 - Marker created
+* 8 - Marker removed
+* 9 - Marker Updated
 
 ## Unit Data and Events
 * 1 - Position
