@@ -21,7 +21,7 @@ When sent to the program there would need to be a identifier connected with the 
 
 ## Unit Data and Events
 * 1 - Position
-* 2 - 
+* 2 - Weapon Direction - weaponDirection https://community.bistudio.com/wiki/weaponDirection
 
 ## Packet IDs
 * 1 - Debug Message
