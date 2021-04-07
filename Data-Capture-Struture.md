@@ -7,6 +7,10 @@ This is from the perspective of the data being collected from the game engine.
 # Summary 
 The data captured will be on two different levels. Over all events and specific unit/object data. 
 
+## Packet IDs
+* 1 - Debug Message
+* 2 - Game Event
+
 ## General Unit/Object Events
 When sent to the program there would need to be a identifier connected with the given object.
 * 1 - Object Created
@@ -35,7 +39,3 @@ When sent to the program there would need to be a identifier connected with the 
 * 0 - Event Type
 * 1 - CBA_MissionTime
 * 2 - Sub-array of relevant data
-
-## Packet IDs
-* 1 - Debug Message
-* 2 - Game Event
