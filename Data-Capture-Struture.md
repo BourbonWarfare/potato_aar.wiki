@@ -19,9 +19,15 @@ When sent to the program there would need to be a identifier connected with the 
 * 8 - Marker removed
 * 9 - Marker updated
 
-## Object Data and Events
-* 1 - Position
-* 2 - Object Azimuth and Elevation - https://cbateam.github.io/CBA_A3/docs/files/common/fnc_viewDir-sqf.html#CBA_fnc_viewDir
+## Unit/Object Update Data
+* 1 - Identifier
+* 2 - Position
+* 3 - Object Azimuth and Elevation - https://cbateam.github.io/CBA_A3/docs/files/common/fnc_viewDir-sqf.html#CBA_fnc_viewDir
+
+## Projectile Update Data
+* 1 - Identifier
+* 2 - Position
+* 3 - VectorUp and VectorDir Array
 
 ## Packet IDs
 * 1 - Debug Message
