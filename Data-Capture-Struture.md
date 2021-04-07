@@ -17,11 +17,11 @@ When sent to the program there would need to be a identifier connected with the 
 * 6 - Projectile destroyed
 * 7 - Marker created
 * 8 - Marker removed
-* 9 - Marker Updated
+* 9 - Marker updated
 
-## Unit Data and Events
+## Object Data and Events
 * 1 - Position
-* 2 - Weapon Direction - weaponDirection https://community.bistudio.com/wiki/weaponDirection
+* 2 - Object Azimuth and Elevation - https://cbateam.github.io/CBA_A3/docs/files/common/fnc_viewDir-sqf.html#CBA_fnc_viewDir
 
 ## Packet IDs
 * 1 - Debug Message
