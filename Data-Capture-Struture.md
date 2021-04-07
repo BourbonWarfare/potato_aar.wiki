@@ -14,6 +14,8 @@ The data captured will be on two different levels. Over all events and specific 
 * 4 - Unit exits vehicle
 * 5 - Projectile fired -  definition of projectile needs to be narrowed down
 * 6 - Projectile Destoryed
+* 7 - Marker Created
+* 8 - Marker Destroyed
 
 ## Unit Data and Events
 * 1 - Position
