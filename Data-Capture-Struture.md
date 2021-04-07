@@ -9,7 +9,6 @@ The data captured will be on two different levels. Over all events and specific 
 
 ## General Unit/Object Events
 When sent to the program there would need to be a identifier connected with the given object.
-* 0 - CBA_MissionTime
 * 1 - Object Created
 * 2 - Object Killed
 * 3 - Object enters vehicle
@@ -31,6 +30,11 @@ When sent to the program there would need to be a identifier connected with the 
 * 1 - Identifier
 * 2 - Position
 * 3 - VectorUp and VectorDir Array
+
+## Event Data
+* 0 - Event Type
+* 1 - CBA_MissionTime
+* 2 - Sub-array of relevant data
 
 ## Packet IDs
 * 1 - Debug Message
