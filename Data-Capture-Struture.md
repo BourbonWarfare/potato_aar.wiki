@@ -42,4 +42,13 @@ When sent to the program there would need to be a identifier connected with the 
 
 ## Marker Information
 * 0 - Marker String ID
-* 1 - 2D Map Position
+* 1 - Alpha
+* 2 - Brush
+* 3 - Channel
+* 4 - Colour
+* 5 - Direction
+* 6 - Position
+* 7 - Shape
+* 8 - Size
+* 9 - Text
+* 10 - Type
