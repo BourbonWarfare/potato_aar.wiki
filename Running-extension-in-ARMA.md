@@ -9,7 +9,7 @@ Connects the network to the external program and allows data to be pushed.
 Shuts down network connection
 
 ## Sending data across network
-`"potato_aar_extension" callExtension ["processData", packetType, placeholder, Arguments...]`
+`"potato_aar_extension" callExtension ["processData", [packetType, placeholder, Arguments...]]`
 
 Sends data to external program. Can only be used when the extension is started up.
 
