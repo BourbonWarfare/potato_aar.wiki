@@ -39,3 +39,7 @@ When sent to the program there would need to be a identifier connected with the 
 * 0 - Event Type
 * 1 - CBA_MissionTime
 * 2 - Sub-array of relevant data
+
+## Marker Information
+* 0 - Marker String ID
+* 1 - 2D Map Position
